@@ -1,0 +1,8 @@
+{
+  "name": "私募股权",
+  "version": "0.1.0",
+  "description": "私募股权交易寻源与工作流工具：目标公司发现、CRM集成和创始人触达",
+  "author": {
+    "name": "Anthropic FSI"
+  }
+}
